@@ -1,0 +1,153 @@
+body{
+    background-color: #FFDA4D;
+    color: #004427;
+
+}
+
+.wrapper {
+    align-items: center;
+}
+.imglogo {
+    width: 3vw;
+    height: 3vw;
+    border-radius: 50%;
+}
+span{
+    margin: 1vw;
+}
+
+.h2CEPOP{
+    margin-bottom: 2vw;
+}
+
+.matricula{
+    font-size: large;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1vw;
+    background-color: #B3E82C;
+    border-radius: 10px;
+    max-width: 60vw;
+    max-height: 4vw;
+    margin: 0 auto;
+    margin-top: 5vw;
+}
+button {
+    padding: 0.5vw 1vw;
+    background-color: #E8C92C;
+    color: #004427;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.content{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    align-items: center;
+    justify-content: center;
+    padding: 2vw;
+    border-radius: 10px;
+    max-width: 80vw;
+    margin: 2vw auto;
+    margin-left: 18vw;
+}
+
+button {
+    padding: 0.5vw 1vw;
+    background-color: #FCD111;
+    color: #004427;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.quadro{
+    width: 70vw;
+    border: 1px;
+    border-radius: 1vw;
+    margin: 0 auto;
+    margin-left: -3vw;
+    padding-left: 2vw;
+    padding-top: 2vw;
+    background-color: #FFF0A2;
+    
+}
+.quadros{
+    display: grid;
+    grid-template-columns: 30% 30% 30%;
+    padding-top: 2vw;
+}
+.metodo{
+    display: grid;
+    grid-template-columns: 60% 40%;
+    margin-bottom: -5vw;
+}
+
+.agenda{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    margin-top: 5vw;
+    padding-bottom: 2vw;
+}
+
+.datas{
+    display: grid;
+    grid-template-columns: 30% 30% 30%;
+    margin-left: -1vw;
+}
+
+.data{
+    background-color: #D7EC80;
+    margin-left: 1vw;
+    text-align: center;
+    border-radius: 10px;
+}
+
+
+h2{
+    margin-bottom: -1vw;
+}
+p{
+    margin-top: -1vw;
+}
+
+.direita{
+    margin-left: 5vw;
+}
+
+.shooter{
+    display: grid;
+    grid-template-columns: 60% 40%;
+}
+
+.buttonmatricula {
+    background-color: #FCD111;
+    color: #004427;
+    border-radius: 5px;
+    margin-left: 10vw;
+    margin-right: 7vw;
+    margin-top: 7vw;
+    margin-bottom: 5vw;
+    padding-top: 2vw;
+
+}
+
+.quadrinho{
+    width: 17vw;
+    height: 15vw;
+    border: 1px ;
+    border-radius: 1vw;
+    margin-top: -3vw;
+    padding-left: 1vw;
+    background-color: #D7EC80;
+}
+
+.h2b{
+    padding-top: 1vw;
+    margin-bottom: 2vw;
+
+}
